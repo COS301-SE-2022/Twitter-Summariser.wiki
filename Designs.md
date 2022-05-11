@@ -4,7 +4,7 @@
 # Login Page
 ![image](https://user-images.githubusercontent.com/85843032/167919887-8aaa8aab-d158-4df5-b52d-f1f49983b32b.png)
 
-# Login Page
+# Signup Page
 ![image](https://user-images.githubusercontent.com/85843032/167919968-1d748228-94a9-4a70-9e64-05c074c9a7e8.png)
 
 # Landing Page
