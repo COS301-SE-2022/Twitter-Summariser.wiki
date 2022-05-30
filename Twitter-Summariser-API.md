@@ -21,3 +21,5 @@
 > apiKey <br/>
 > email <br/>
 > username <br/>
+* Invalid password or nonexistent email (more meaningful error responses coming):
+> statusCode: 403
