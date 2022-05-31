@@ -23,3 +23,10 @@
 > username <br/>
 * Invalid password or nonexistent email (more meaningful error responses coming):
 > statusCode: 403
+
+## Search
+* Endpoint: http://localhost:3000/dev/search <br/>
+* Type: Post
+* Request Body:
+> keyword <br/>
+> numOfTweets <br/>
