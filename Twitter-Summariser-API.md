@@ -31,6 +31,6 @@
 > keyword <br/>
 > numOfTweets <br/>
 > sortBy <br>
-    > byLikes <br>
-    > byComments <br>
-    > byRetweets <br>
+>> byLikes <br>
+>> byComments <br>
+>> byRetweets <br>
