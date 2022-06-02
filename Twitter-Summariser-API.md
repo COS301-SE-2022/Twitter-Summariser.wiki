@@ -30,3 +30,7 @@
 * Request Body:
 > keyword <br/>
 > numOfTweets <br/>
+> sortBy <br>
+    > byLikes
+    > byComments
+    > byRetweets
