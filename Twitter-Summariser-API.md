@@ -28,9 +28,13 @@
 * Endpoint: http://localhost:3000/dev/search <br/>
 * Type: Post
 * Request Body:
+> apiKey
 > keyword <br/>
 > numOfTweets <br/>
 > sortBy <br>
 >> byLikes <br>
 >> byComments <br>
 >> byRetweets <br>
+> filterBy <br/>
+>> noneReply <br/>
+>> verifiedTweets<br/>
