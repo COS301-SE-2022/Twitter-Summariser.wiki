@@ -25,7 +25,7 @@
 > statusCode: 403
 
 ## Search
-* Endpoint: http://localhost:3000/dev/search <br/>
+* Endpoint: http://localhost:4000/dev/search <br/>
 * Type: Post
 * Request Body:
 > apiKey
