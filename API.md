@@ -28,7 +28,7 @@
 * Endpoint: http://localhost:4000/dev/search <br/>
 * Type: Post
 * Request Body:
-> apiKey
+> apiKey <br>
 > keyword <br/>
 > numOfTweets <br/>
 > sortBy <br/>
@@ -39,3 +39,30 @@
 > filterBy <br/>
 >> noneReply <br/>
 >> verifiedTweets<br/>
+
+## Generate Report
+* Endpoint: https://czbmusycz2.execute-api.us-east-1.amazonaws.com/dev/generateReport
+* Type: Post
+* Request Body:
+> apiKey <br/>
+> resultSetID <br/>
+> author <br/>
+
+* Response Body:
+> Report <br/>
+>> reportID <br/>
+>> resultSetID <br/>
+>> apiKey <br/>
+>> dateCreated <br/>
+>> author <br/>
+
+> Tweets [ <br/>
+>> username <br/>
+>> fullname <br/>
+>> dateOT <br/>
+>> numComments <br/>
+>> numLikes <br/>
+>> numRetweets <br/>
+>> text <br/>
+>> tweetId <br/>
+>> resultSetId <br/>
