@@ -11,4 +11,4 @@ Twitter Summariser Web designs:
 * [Web page designs](https://github.com/COS301-SE-2022/Twitter-Summariser/wiki/Designs)
 
 Twitter Summariser API:
-* [API](https://github.com/COS301-SE-2022/Twitter-Summariser/wiki/Twitter-Summariser-API)
+* [API](https://github.com/COS301-SE-2022/Twitter-Summariser/wiki/API )
