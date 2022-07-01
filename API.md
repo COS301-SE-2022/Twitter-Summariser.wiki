@@ -1,4 +1,4 @@
-# Endpoint prefix: 
+# Endpoint prefix: `https://3vdykbiva3.execute-api.us-east-1.amazonaws.com/dev/`
 
 ## Sign Up
 * Endpoint: http://localhost:3000/dev/signup <br />
