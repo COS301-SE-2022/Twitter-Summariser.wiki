@@ -1,4 +1,5 @@
-# Endpoint prefix: `https://3vdykbiva3.execute-api.us-east-1.amazonaws.com/dev/`
+# Endpoint prefix: 
+`https://3vdykbiva3.execute-api.us-east-1.amazonaws.com/dev/`
 
 ## Sign Up
 * Endpoint: prefix+signup <br />
@@ -95,27 +96,12 @@
 >> dateCreated <br/>
 ]
 
-## get draft Report
-* Endpoint: prefix+getDraftReport
+## get Report
+* Endpoint: prefix+getReport
 * Type: post
 * Request Body:
 > reportID
 > apiKey
-* Response Body:
-> report [
->> block[ <br/>
->>> blockType <br/>
->>> position <br/>
->>> Tweet/RichText <br/>
->> ] <br/>
->> numOfBlocks <br/>
-> ]
-
-## get published Report
-* Endpoint: prefix+getPublishedReport
-* Type: post
-* Request Body:
-> reportID
 * Response Body:
 > report [
 >> block[ <br/>
