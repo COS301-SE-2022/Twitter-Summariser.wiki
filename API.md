@@ -72,7 +72,7 @@
 
 ## Get All Published Reports
 * Endpoint: prefix+getAllPublishedReports
-*Type: get
+* Type: post
 * Request Body:
 * Response Body: 
 > Reports[ <br/>
@@ -84,7 +84,7 @@
 
 ## Get All My Draft Reports
 * Endpoint: prefix+getAllMyDraftReports
-*Type: get
+* Type: get
 * Request Body:
 > apiKey <br>
 * Response Body: 
@@ -94,3 +94,17 @@
 >> author <br/>
 >> dateCreated <br/>
 ]
+
+## get published Report
+* Endpoint: prefix+getPublishedReport
+* Type: post
+* Request Body:
+> reportID
+* Response Body:
+> report [
+>> block[ <br/>
+>>> blockType <br/>
+>>> position <br/>
+>>> Tweet/RichText <br/>
+>> ] <br/>
+>> numOfBlocks <br/>
