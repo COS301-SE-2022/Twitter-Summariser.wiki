@@ -1,7 +1,7 @@
 # Endpoint prefix: `https://3vdykbiva3.execute-api.us-east-1.amazonaws.com/dev/`
 
 ## Sign Up
-* Endpoint: http://localhost:3000/dev/signup <br />
+* Endpoint: prefix+signup <br />
 * Type: Post <br/>
 * Request Body: 
 > email <br/>
@@ -14,7 +14,7 @@
 > username <br/>
 
 ## Login
-* Endpoint: http://localhost:3000/dev/login <br/>
+* Endpoint: prefix+/login <br/>
 * Type: Post <br/>
 * Request Body:
 > email <br/>
@@ -27,7 +27,7 @@
 > statusCode: 403
 
 ## Search
-* Endpoint: http://localhost:4000/dev/search <br/>
+* Endpoint: prefix+searchTweets <br/>
 * Type: Post
 * Request Body:
 > apiKey <br>
@@ -43,7 +43,7 @@
 >> verifiedTweets<br/>
 
 ## Generate Report
-* Endpoint: https://czbmusycz2.execute-api.us-east-1.amazonaws.com/dev/generateReport
+* Endpoint: prefix+generateReport
 * Type: Post
 * Request Body:
 > apiKey <br/>
@@ -68,3 +68,29 @@
 >> text <br/>
 >> tweetId <br/>
 >> resultSetId <br/>
+]
+
+## Get All Published Reports
+* Endpoint: prefix+getAllPublishedReports
+*Type: get
+* Request Body:
+* Response Body: 
+> Reports[ <br/>
+>> ReportID <br/>
+>> title <br/>
+>> author <br/>
+>> dateCreated <br/>
+]
+
+## Get All My Draft Reports
+* Endpoint: prefix+getAllMyDraftReports
+*Type: get
+* Request Body:
+> apiKey <br>
+* Response Body: 
+> Reports[ <br/>
+>> ReportID <br/>
+>> title <br/>
+>> author <br/>
+>> dateCreated <br/>
+]
