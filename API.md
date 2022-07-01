@@ -1,3 +1,5 @@
+# Endpoint prefix: 
+
 ## Sign Up
 * Endpoint: http://localhost:3000/dev/signup <br />
 * Type: Post <br/>
