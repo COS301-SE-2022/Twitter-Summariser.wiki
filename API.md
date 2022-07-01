@@ -95,6 +95,22 @@
 >> dateCreated <br/>
 ]
 
+## get draft Report
+* Endpoint: prefix+getDraftReport
+* Type: post
+* Request Body:
+> reportID
+> apiKey
+* Response Body:
+> report [
+>> block[ <br/>
+>>> blockType <br/>
+>>> position <br/>
+>>> Tweet/RichText <br/>
+>> ] <br/>
+>> numOfBlocks <br/>
+> ]
+
 ## get published Report
 * Endpoint: prefix+getPublishedReport
 * Type: post
@@ -108,3 +124,4 @@
 >>> Tweet/RichText <br/>
 >> ] <br/>
 >> numOfBlocks <br/>
+> ]
