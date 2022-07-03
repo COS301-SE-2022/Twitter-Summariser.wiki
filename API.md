@@ -100,7 +100,7 @@
 * Endpoint: prefix+getReport
 * Type: post
 * Request Body:
-> reportID
+> reportID <br/>
 > apiKey
 * Response Body:
 > report [
