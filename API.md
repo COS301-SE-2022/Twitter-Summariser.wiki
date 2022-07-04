@@ -101,7 +101,7 @@
 * Type: post
 * Request Body:
 > reportID <br/>
-> apiKey
+> apiKey <br/>
 * Response Body:
 > report [
 >> block[ <br/>
@@ -111,3 +111,31 @@
 >> ] <br/>
 >> numOfBlocks <br/>
 > ]
+
+## Publish report
+* Endpoint: prefix+publishReport
+* Type: post
+* Request Body:
+> reportID <br/>
+> apiKey <br/>
+* Response Body:
+> report
+
+
+## Unpublish report
+* Endpoint: prefix+unpublishReport
+* Type: post
+* Request Body:
+> reportID <br/>
+> apiKey <br/>
+* Response Body:
+> report
+
+## Delete Draft report
+* Endpoint: prefix+deleteReport
+* Type: post
+* Request Body:
+> reportID <br/>
+> apiKey <br/>
+* Response Body:
+> report
