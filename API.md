@@ -119,7 +119,12 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report
+> report <br/>
+>> reportID <br/>
+>> status <br/>
+>> dateCreated <br/>
+>> title <br/>
+>> author <br/>
 
 
 ## Unpublish report
@@ -129,7 +134,12 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report
+> report <br/>
+>> reportID <br/>
+>> status <br/>
+>> dateCreated <br/>
+>> title <br/>
+>> author <br/>
 
 ## Delete Draft report
 * Endpoint: prefix+deleteReport
@@ -138,4 +148,9 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report
+> report <br/>
+>> reportID <br/>
+>> status <br/>
+>> dateCreated <br/>
+>> title <br/>
+>> author <br/>
