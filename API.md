@@ -174,3 +174,16 @@
 > email <br/>
 * Response Body:
 > 
+
+## get Share report
+* Endpoint: prefix+getSharedReport
+* Type: post
+* Request Body:
+> apiKey <br/>
+* Response Body:
+> Reports[ <br/>
+>> ReportID <br/>
+>> title <br/>
+>> author <br/>
+>> dateCreated <br/>
+]
