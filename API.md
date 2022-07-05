@@ -157,7 +157,7 @@
 >> author <br/>
 
 ## Delete result set
-* Endpoint: prefix+deleteReport
+* Endpoint: prefix+deleteResultSet
 * Type: post
 * Request Body:
 > resultSetID <br/>
