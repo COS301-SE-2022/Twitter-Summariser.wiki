@@ -143,7 +143,7 @@
 >> author <br/>
 
 ## Delete Draft report
-* Endpoint: prefix+deleteReport
+* Endpoint: prefix+deleteDraftReport
 * Type: post
 * Request Body:
 > reportID <br/>
