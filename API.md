@@ -103,7 +103,7 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report [
+> report: report [
 >> block[ <br/>
 >>> blockType <br/>
 >>> position <br/>
@@ -111,6 +111,7 @@
 >> ] <br/>
 >> numOfBlocks <br/>
 > ]
+> permissions: 
 
 ## Publish report
 * Endpoint: prefix+publishReport
@@ -154,3 +155,12 @@
 >> dateCreated <br/>
 >> title <br/>
 >> author <br/>
+
+## Delete result set
+* Endpoint: prefix+deleteReport
+* Type: post
+* Request Body:
+> resultSetID <br/>
+> apiKey <br/>
+* Response Body:
+> resultset
