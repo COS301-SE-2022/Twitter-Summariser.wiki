@@ -164,3 +164,13 @@
 > apiKey <br/>
 * Response Body:
 > resultset
+
+## Share report
+* Endpoint: prefix+shareReport
+* Type: post
+* Request Body:
+> reportID <br/>
+> apiKey <br/>
+> email <br/>
+* Response Body:
+> 
