@@ -73,7 +73,7 @@
 
 ## Get All Published Reports
 * Endpoint: prefix+getAllPublishedReports
-* Type: post
+* Type: get
 * Request Body:
 * Response Body: 
 > Reports[ <br/>
@@ -85,7 +85,7 @@
 
 ## Get All My Draft Reports
 * Endpoint: prefix+getAllMyDraftReports
-* Type: get
+* Type: post
 * Request Body:
 > apiKey <br>
 * Response Body: 
