@@ -187,3 +187,16 @@
 > reportBlockID <br/>
 * Response Body:
 > 
+
+## Get All My Publish Reports
+* Endpoint: prefix+getAllMyPublishedReports
+* Type: get
+* Request Body:
+> apiKey <br>
+* Response Body: 
+> Reports[ <br/>
+>> ReportID <br/>
+>> title <br/>
+>> author <br/>
+>> dateCreated <br/>
+]
