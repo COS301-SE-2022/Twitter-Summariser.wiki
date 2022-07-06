@@ -120,12 +120,7 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report <br/>
->> reportID <br/>
->> status <br/>
->> dateCreated <br/>
->> title <br/>
->> author <br/>
+>
 
 
 ## Unpublish report
@@ -135,12 +130,7 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
-> report <br/>
->> reportID <br/>
->> status <br/>
->> dateCreated <br/>
->> title <br/>
->> author <br/>
+>
 
 ## Delete Draft report
 * Endpoint: prefix+deleteDraftReport
@@ -163,7 +153,7 @@
 > resultSetID <br/>
 > apiKey <br/>
 * Response Body:
-> resultset
+> 
 
 ## Share report
 * Endpoint: prefix+shareReport
@@ -187,3 +177,13 @@
 >> author <br/>
 >> dateCreated <br/>
 ]
+
+## delete report block
+* Endpoint: prefix+deleteReportBlock
+* Type: post
+* Request Body:
+> apiKey <br/>
+> reportID <br/>
+> reportBlockID <br/>
+* Response Body:
+> 
