@@ -190,7 +190,7 @@
 
 ## Get All My Publish Reports
 * Endpoint: prefix+getAllMyPublishedReports
-* Type: get
+* Type: post
 * Request Body:
 > apiKey <br>
 * Response Body: 
@@ -200,3 +200,19 @@
 >> author <br/>
 >> dateCreated <br/>
 ]
+
+## Get result set
+* Endpoint: prefix+getResultSet
+* Type: post
+* Request Body:
+> apiKey <br>
+> resultSetID <br/>
+* Response Body: 
+> sortOption <br/>
+> filterOption <br/>
+> dateCreated <br/>
+> searchPhrase <br/>
+> id <br/>
+> tweets [<br/>
+>> tweetIDs
+>]
