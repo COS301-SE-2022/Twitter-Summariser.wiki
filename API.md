@@ -1,5 +1,5 @@
 # Endpoint prefix: 
-`https://3vdykbiva3.execute-api.us-east-1.amazonaws.com/dev/`
+`https://<API-ID>.execute-api.us-east-1.amazonaws.com/dev/`
 
 ## Sign Up
 * Endpoint: prefix+signup <br />
