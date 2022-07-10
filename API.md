@@ -159,6 +159,7 @@
 * Endpoint: prefix+shareReport
 * Type: post
 * Request Body:
+* type: (Either "EDITOR" or "VIEWER")
 > reportID <br/>
 > apiKey <br/>
 > email <br/>
