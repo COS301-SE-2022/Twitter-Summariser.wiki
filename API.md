@@ -219,3 +219,14 @@ When you getReport, please make sure you check the permissions to return the cor
 > tweets [<br/>
 >> tweetIDs
 >]
+
+## Add custom tweets
+* Endpoint: prefix+addCustomTweet
+* Type: post
+* Request Body:
+> apiKey <br>
+> reportID <br/>
+> url <br>
+> resultSetID <br/>
+* Response Body: 
+> 
