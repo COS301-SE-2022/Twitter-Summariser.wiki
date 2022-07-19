@@ -227,6 +227,16 @@ When you getReport, please make sure you check the permissions to return the cor
 > apiKey <br>
 > reportID <br/>
 > url <br>
-> resultSetID <br/>
+* Response Body: 
+> 
+
+## reorder tweets
+* Endpoint: prefix+reorderTweets
+* Type: post
+* Request Body:
+> apiKey <br>
+> reportID <br/>
+> reportBlockID1 <br/>
+> reportBlockID2 <br/>
 * Response Body: 
 > 
