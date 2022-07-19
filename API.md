@@ -103,6 +103,7 @@
 > reportID <br/>
 > apiKey <br/>
 * Response Body:
+> permissions: 'OWNER' | 'VIEWER' | 'EDITOR'
 > report: report [
 >> block[ <br/>
 >>> blockType <br/>
@@ -111,7 +112,6 @@
 >> ] <br/>
 >> numOfBlocks <br/>
 > ] <br/>
-> permissions: 
 
 ## Publish report
 * Endpoint: prefix+publishReport
