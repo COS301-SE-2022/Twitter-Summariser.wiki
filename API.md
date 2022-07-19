@@ -113,6 +113,8 @@
 >> numOfBlocks <br/>
 > ] <br/>
 
+When you getReport, please make sure you check the permissions to return the correct report view, as in if the permission is "VIEWER", display the report in view mode and as well if the the report is published, always return it in view mode and only the owner should have the ability to unpublish it, i.e permission should be "OWNER". And if a report is a draft report only the "OWNER" can share it. As well only the owner can share the report for editing and only when the report is a draft(and only the owner can share a draft report". But everyone can share a report only in view mode tho.
+
 ## Publish report
 * Endpoint: prefix+publishReport
 * Type: post
