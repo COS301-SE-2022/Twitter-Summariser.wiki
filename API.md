@@ -110,7 +110,7 @@
 >>> Tweet/RichText <br/>
 >> ] <br/>
 >> numOfBlocks <br/>
-> ]
+> ] <br/>
 > permissions: 
 
 ## Publish report
